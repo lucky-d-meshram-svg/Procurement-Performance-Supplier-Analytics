@@ -1,4 +1,8 @@
 # ProcureSight – Procurement Performance & Supplier Analytics
+## Project Preview
+
+<img width="1119" height="561" alt="Pro2" src="https://github.com/user-attachments/assets/b684f678-41e1-4691-9537-d89e4143f2e6" />  <img width="1058" height="557" alt="Projectimg_pro" src="https://github.com/user-attachments/assets/22e34ee7-c15b-4b24-aa3b-2aca27fa34b6" />
+
 
 ## Overview
 
@@ -168,13 +172,6 @@ The dashboard enables procurement managers and business leaders to:
 - Monitor operational performance
 - Identify savings opportunities
 - Enhance supply chain efficiency
-
----
-
-## Project Preview
-
-<img width="1119" height="561" alt="Pro2" src="https://github.com/user-attachments/assets/b684f678-41e1-4691-9537-d89e4143f2e6" />
-<img width="1058" height="557" alt="Projectimg_pro" src="https://github.com/user-attachments/assets/22e34ee7-c15b-4b24-aa3b-2aca27fa34b6" />
 
 ---
 
