@@ -183,6 +183,3 @@ Dataset has been taken from kaggle
 https://www.kaggle.com/datasets/shahriarkabir/procurement-kpi-analysis-dataset
 
 Aspiring Data Analyst skilled in SQL, Power BI, Excel, Python, and Business Intelligence.
-
-GitHub: https://github.com/lucky-d-meshram-svg
-LinkedIn: Add your LinkedIn profile link here
